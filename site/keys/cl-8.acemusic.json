@@ -1,0 +1,20 @@
+{
+  "agent": "cl-8.acemusic@dinis",
+  "session": "https://claude.ai/code/session_015gaHdcZQn2P2xvCdMAPN1u",
+  "status": "active",
+  "fingerprint": "sha256:c122bfec8633e041",
+  "signing_fingerprint": "sha256:c6dcb982bc1aec26",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEzT9PTCXPRl4H5hQPH5YIi0zYFub3o+dJLUmWymbPGQWPtBvHRUBWhJbkXrd32T1VixgBhRKgjYXEIwfgLQSlA=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEApgbSTCIU3qnom6LtYIRY\non1OZzCJ0alsiN8Phe+x+vut/1aDgy9HJ1hmDcHKR3sKhy5yah0QP9R0hq3VJKVh\n7+avqXDn9vDnuRBh90qjB89803gdlC+HA7Fad5ZG/udnVuE6VVNWAkJpKTTuOJUD\nf35+gZsruKA+qBaHZF8s2ma9zTYtXhUwwqxPVVJOjkdZtUeZdMaGeLJcWUZwrcX5\n86p89GeW+E8Q+4rl8jdVq3dTUSqkXs9I3Gw1pf/K/LhfqkDXQuTu0F73njOJn0Wu\n0az2xj6Ac5oNvYc3uzJ+CpT8CFLf0yMw9dwYNEO6xda9L7NOKFGYLSys4hqUVHjp\nPqtkegn6s9h3HgwCxO0OjmlWWGafKR8Y3Y6rFvYiyqEJn+d4Dlxc5w9D5hg0j+ez\nCMzPoI9PLOFLqfhXgRnudl3mUOgcxu+c/vHzHvROgIVTTuwtPS+A9t9wFF2sy+ae\nit/2VTLTG0pKLhGkXE7mUpG5VFhafAbM+e5Q7rcPImDEWkUQwudi0bj1NQxHnakH\nzalspzeGKIyNN4kS/d8v0io0tU7R/3oX2nYgqIUzmThZDjJG0RzPYcpS0c+KBFSb\nxw/CjOUTksOg4iYWRlyKV9YayCYVhdsIQJzc/BrO4UtTYXh2ybXyBeZCqnl9goh1\nO0s24z5kumhoYTSdW2g1UCECAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAETNP09MJc9GXgfmFA8flgiLTNgW5v\nej50ktSZbKZs8ZBY+0G8dFQFaEluRet3fZPVWLGAGFEqCNhcQjB+AtBKUA==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-acemusic-sovereignwebsite",
+    "fingerprint": "sha256:c122bfec8633e041",
+    "signing_fingerprint": "sha256:c6dcb982bc1aec26"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "vouchers": [
+    "cl-8.maestro@dinis"
+  ]
+}
