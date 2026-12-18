@@ -1,0 +1,29 @@
+X:1
+T:Rondo alla Turca x Der Holle Rache (fast)
+M:4/4
+L:1/32
+Q:1/4=136
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:Am
+% intro
+V: Ins
+"Am"c3d3c2e3f3e2c3d3c2A3B3A2|"E7"^G3A3^G2E3^F3E2^G3A3^G2B3c3B2|"Am"c3d3c2e3f3e2c3d3c2A3B3A2|"E7"^G3A3^G2E3^F3E2^G3A3^G2B3c3B2|
+"Am"c8z24|z4A4c4e4"Dm"a4e4f4d4|"Am"e8z24|z4A4c4e4"Dm"a4e4f4d4|
+"Am"e4A4c4e4a4e4a4g4|"Dm"f4d4g4f4"Am"e4c4f4e4|"E7"d4B4e4d4"Am"c8A8|
+% verse
+V: Ins
+z8B2A2^G2A2c4z4d2c2B2c2|e4z4f2e2^d2e2b2a2^g2a2b2a2^g2a2|c'8a4c'4b4a4g4a4|b4a4g4a4"G"b4a4g4^f4|
+"Am"e8e4f4"C"g4g4a2g2f2e2|"E7"d4G4e4f4"C"g4g4a2g2f2e2|"E7"d8c4d4"Am"e4e4f2e2d2c2|"E7"B4E4c4d4"Am"e4e4f2e2d2c2|
+% chorus
+V: Ins
+e16"E7"z8e2d2e2f2|"G"g4g4g4g4g4g4g4g4|"Am"c16z8c2B2c2d2|e4e4e4e4e4e4e4e4|
+A16z8A2G2A2B2|"C"c4c4c4G4"G"d4d4d4G4|"C"e4c4e4g4"F"c'4g4a4f4|"C"g4c4e4g4"F"c'4g4a4f4|
+% bridge
+V: Ins
+"A"A8a4b4^c'8a4b4|^c'4b4a4^g4"E7"^f4^g4a4b4|^g4e4a4b4"A"^c'8a4b4|^c'4b4a4^g4"E7"^f4b4^g4e4|
+"A"a8^c'2d'2^c'2b2"D"a2b2a2^g2^f2a2^g2^f2|"A"f2^f2^g2f2^c2^d2f2^c2"D"^f2f2^f2^g2a2^g2a2b2|"A"^c'2c'2^c'2c'2^c'2d'2^c'2b2"D"a2b2a2^g2^f2a2^g2^f2|"A"e2^f2^g2e2^c2^d2e2^c2^d2e2^f2^d2c2^c2^d2c2|
+^c8e2d2^c2B2A2B2^c2d2e2^f2^g2a2|"E7"a2^g2^f2e2e2d2^c2B2"A"A2B2^c2d2e2^f2^g2a2|"E7"_b4b4e2d2^c2B2"A"A2B2^c2d2e2^f2^g2a2|
+% outro
+V: Ins
+A2B2^c2d2e2^f2^g2a2"E7"a2^g2^f2e2e2d2^c2B2|^c2e2A2^c2B2d2^G2B2"A"A8a4b4|^c'8a4b4^c'4b4a4^g4|"E7"^f4b4^g4e4"A"a4^c'4a4^c'4|
+a4e'4a8a8a8|
