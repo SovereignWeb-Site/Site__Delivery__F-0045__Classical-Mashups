@@ -1,0 +1,31 @@
+X:1
+T:Fur Elise
+M:3/8
+L:1/16
+Q:1/4=72
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:Am
+% intro
+V: Ins
+"E7"e^de^deB|"Am"dcA3C|"E7"EAB3E|"Am"^GBc3E|
+"E7"e^de^deB|"Am"dcA3C|"E7"EAB3E|"Am"cBA4|
+A3Bcd|e3Gfe|"E7"d3Fed|"Am"c3Edc|
+% verse
+V: Ins
+"E7"B3Ee2-|"Am"eee'3^d|e3^de^d|"E7"e^deBdc|
+"Am"A3CEA|"E7"B3E^GB|"Am"c3Ee^d|"E7"e^deBdc|
+"Am"A3CEA|"E7"B3EcB|"Am"A3Bcd|A3cc2|
+% chorus
+V: Ins
+"F"c4f2|"E7"e2d2^a2|"Am"agfedc|^A2A4|
+c4d^d|e3efA|c4d2|"E7"e3Be^d|
+e3Be^d|"Am"e^de^de^d|"E7"e^deBdc|"Am"A3CEA|
+% bridge
+V: Ins
+"E7"B3E^GB|"Am"c3Ee^d|"E7"e^deBdc|"Am"A3CEA|
+"E7"B3EcB|"Am"A3Bcd|e3Gfe|"E7"d3Fed|
+"Am"c3Edc|"E7"B3Ee2-|"Am"eee'3^d|e3^de^d|
+% outro
+V: Ins
+"E7"e^deBdc|"Am"A3CEA|"E7"B3E^GB|"Am"c3Ee^d|
+"E7"e^deBdc|"Am"A3CEA|"E7"B3EcB|"Am"A6|

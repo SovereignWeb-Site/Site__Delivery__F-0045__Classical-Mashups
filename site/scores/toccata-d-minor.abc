@@ -1,0 +1,19 @@
+X:1
+T:Toccata in D minor
+M:4/4
+L:1/32
+Q:1/4=60
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:Dm
+% intro
+V: Ins
+"Dm"a6-a_dd2z6A4-AEF_DD2z6|
+% verse
+V: Ins
+"A7"DE2_DDE2_DDE2_DD2E2FG2EFG2EFG2EF2G2|AB2GAB2GAB2GA2z16_d2|de2_dde2_dde2_dd2e2fg2efg2efg2ef2g2|ab2gab2gab2ga2z16a2|
+% chorus
+V: Ins
+"Dm"gb2egb2efa2dfa2deg2ceg2cdf2Bdf2B|"A7"ce2Ace2ABd2GBd2G"C"Ac2FAc2FGB2EGB2E|"A7"FA2DFA2DEG2_DEG2_D"Gm"z8B8-|B8-BAGFED_D=B,"A7"_D2A,2_D2EGF6E2|
+% outro
+V: Ins
+"Dm"F8z6A2d2e2f2d2e2f2g2e2|"A7"f2g2a2f2g2a2b2g2a2f2g2e2f2d2e2_d2|d2A2B2G2A2F2G2E2"Dm"F2D2G2E2F2D2E2_D2|"A7"D2A,2B,2G,2A,2F,2G,2E,2"Dm"F,2D,2G,2E,2F,2D,2E,2_D,2|
