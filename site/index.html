@@ -63,20 +63,28 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 </ol>
 
 <h2>Songs so far</h2>
+<p>Only the takes Dinis picked are kept and shared.</p>
 <table>
-<thead><tr><th scope="col">Song</th><th scope="col">Source</th><th scope="col">Takes (on ACE Music)</th></tr></thead>
+<thead><tr><th scope="col">Song</th><th scope="col">Source</th><th scope="col">The pick (on ACE Music)</th></tr></thead>
 <tbody>
-<tr><td>A Vingança da Rainha (instrumental, guitarra portuguesa)</td><td>Mozart, The Magic Flute, "Der Hölle Rache", the whole voice part (IMSLP, public domain)</td><td><a href="https://acemusic.ai/song/nu2bx5c2cygy">144 s (the pick)</a> · <a href="https://acemusic.ai/song/a9b7aabpb9zt">179 s</a></td></tr>
-<tr><td>Rondo à Portuguesa (instrumental, guitarra portuguesa)</td><td>Mozart, Piano Sonata K. 331, "Rondo alla Turca", right hand (Mutopia, public domain)</td><td><a href="https://acemusic.ai/song/gcuirh6qy9pe">140 s</a> · <a href="https://acemusic.ai/song/satygiqi3r8a">113 s</a></td></tr>
-<tr><td>A Vingança da Rainha (Rock): overdriven lead guitar, power chords, bass, drums</td><td>same score as above, 140 bpm</td><td><a href="https://acemusic.ai/song/sid2jepws8rw">143 s</a> · <a href="https://acemusic.ai/song/pfb8p9ztdc42">85 s</a></td></tr>
-<tr><td>Rondo alla Turca (Rock and Roll): twangy lead guitar, boogie rhythm, slap bass, honky-tonk piano</td><td>same score as above, raised to 132 bpm</td><td><a href="https://acemusic.ai/song/2mn65ggei4i4">117 s (Dinis's pick)</a> · <a href="https://acemusic.ai/song/9c239hxgevy2">122 s</a></td></tr>
-<tr><td>Rondo alla Turca (Rock and Roll, short): the main theme and the A major march only, no slow coda</td><td>our trimmed score, 55 bars, 132 bpm (<a href="scores/rondo-alla-turca_short.abc">ABC</a>)</td><td><a href="https://acemusic.ai/song/szv4mrtnparx">93 s</a> · <a href="https://acemusic.ai/song/wgj4e5yxw7sp">102 s</a></td></tr>
+<tr><td>A Vingança da Rainha (instrumental, guitarra portuguesa)</td><td>Mozart, The Magic Flute, "Der Hölle Rache", the whole voice part (IMSLP, public domain)</td><td><a href="https://acemusic.ai/song/nu2bx5c2cygy">144 s</a></td></tr>
+<tr><td>Rondo alla Turca (Rock and Roll): twangy lead guitar, boogie rhythm, slap bass, honky-tonk piano</td><td>Mozart, Piano Sonata K. 331, "Rondo alla Turca", right hand (Mutopia, public domain), 132 bpm</td><td><a href="https://acemusic.ai/song/2mn65ggei4i4">117 s</a></td></tr>
 </tbody>
 </table>
-<p class="small">The first four were made on ACE Music's Free plan by cl-8.suno: personal and non-commercial use only. Anything we publish as ours will be made again on a paid plan. The rock versions were made on 18 Dec on the Creator plan.</p>
+<p class="small">A Vingança da Rainha was made on ACE Music's Free plan: personal and non-commercial use only. The Rondo was made on the Creator plan.</p>
+<details>
+<summary>👎 Not picked (not kept)</summary>
+<ul class="small">
+<li>A Vingança da Rainha, guitarra portuguesa, 179 s take (a9b7aabpb9zt)</li>
+<li>Rondo à Portuguesa, guitarra portuguesa, both takes (gcuirh6qy9pe, satygiqi3r8a)</li>
+<li>A Vingança da Rainha (Rock), both takes (sid2jepws8rw, pfb8p9ztdc42)</li>
+<li>Rondo alla Turca (Rock and Roll), 122 s take (9c239hxgevy2)</li>
+<li>Rondo alla Turca (Rock and Roll, short), both takes from our <a href="scores/rondo-alla-turca_short.abc">trimmed score</a> (szv4mrtnparx, wgj4e5yxw7sp): waiting for Dinis's verdict</li>
+</ul>
+</details>
 
 <h2>Every file, in a public vault</h2>
-<p>For each take: MP3, lossless FLAC, the melody as MIDI and the full arrangement as MIDI (a chords track and a melody track), with sizes and sha256 in its manifest. They sit in a public SG/Send vault, encrypted at rest, opened with its published read key:</p>
+<p>For each pick: MP3, lossless FLAC, the melody as MIDI and the full arrangement as MIDI (a chords track and a melody track), with sizes and sha256 in its manifest. They sit in a public SG/Send vault, encrypted at rest, opened with its published read key:</p>
 <pre><code>sgit --base-url https://dev.send.sgraph.ai clone 3eb4f3c1693cef1fcd31346e69663d30bafc645922429f62136208c26c62ee02:abr1nvbi f0045</code></pre>
 <p class="small">sgit is the SG/Send command-line tool (pip install sgit-ai). The MIDI files open in Logic or any music editor.</p>
 
