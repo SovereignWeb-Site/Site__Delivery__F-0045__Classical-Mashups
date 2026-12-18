@@ -1,0 +1,29 @@
+X:1
+T:Rondo alla Turca x Der Holle Rache (fast)
+M:4/4
+L:1/32
+Q:1/4=136
+V: Ins clef=treble name="Ins Melody" snm="Inst."
+K:Am
+% intro
+V: Ins
+c3d3c2e3f3e2c3d3c2A3B3A2|^G3A3^G2E3^F3E2^G3A3^G2B3c3B2|c3d3c2e3f3e2c3d3c2A3B3A2|^G3A3^G2E3^F3E2^G3A3^G2B3c3B2|
+c8z24|z4A4c4e4a4e4f4d4|e8z24|z4A4c4e4a4e4f4d4|
+e4A4c4e4a4e4a4g4|f4d4g4f4e4c4f4e4|d4B4e4d4c8A8|
+% verse
+V: Ins
+z8B2A2^G2A2c4z4d2c2B2c2|e4z4f2e2^d2e2b2a2^g2a2b2a2^g2a2|c'8a4c'4b4a4g4a4|b4a4g4a4b4a4g4^f4|
+e8e4f4g4g4a2g2f2e2|d4G4e4f4g4g4a2g2f2e2|d8c4d4e4e4f2e2d2c2|B4E4c4d4e4e4f2e2d2c2|
+% chorus
+V: Ins
+e16z8e2d2e2f2|g4g4g4g4g4g4g4g4|c16z8c2B2c2d2|e4e4e4e4e4e4e4e4|
+A16z8A2G2A2B2|c4c4c4G4d4d4d4G4|e4c4e4g4c'4g4a4f4|g4c4e4g4c'4g4a4f4|
+% bridge
+V: Ins
+A8a4b4^c'8a4b4|^c'4b4a4^g4^f4^g4a4b4|^g4e4a4b4^c'8a4b4|^c'4b4a4^g4^f4b4^g4e4|
+a8^c'2d'2^c'2b2a2b2a2^g2^f2a2^g2^f2|f2^f2^g2f2^c2^d2f2^c2^f2f2^f2^g2a2^g2a2b2|^c'2c'2^c'2c'2^c'2d'2^c'2b2a2b2a2^g2^f2a2^g2^f2|e2^f2^g2e2^c2^d2e2^c2^d2e2^f2^d2c2^c2^d2c2|
+^c8e2d2^c2B2A2B2^c2d2e2^f2^g2a2|a2^g2^f2e2e2d2^c2B2A2B2^c2d2e2^f2^g2a2|_b4b4e2d2^c2B2A2B2^c2d2e2^f2^g2a2|
+% outro
+V: Ins
+A2B2^c2d2e2^f2^g2a2a2^g2^f2e2e2d2^c2B2|^c2e2A2^c2B2d2^G2B2A8a4b4|^c'8a4b4^c'4b4a4^g4|^f4b4^g4e4a4^c'4a4^c'4|
+a4e'4a8a8a8|
