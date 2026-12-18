@@ -40,6 +40,7 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border-bottom:1p
 .seg{color:#fff;font-size:.75rem;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;border-right:1px solid rgba(255,255,255,.6)}
 .maplist{padding-left:1.2rem;font-size:.9rem}.dot{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;margin-right:.4rem;vertical-align:middle}
 .sheet{background:#fff;border-radius:6px;overflow-x:auto}
+pre{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.6rem;overflow-x:auto;font-size:.8rem}
 .midi a{display:inline-block;margin:.5rem 0;font-weight:600}
 footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
 </style>
@@ -67,9 +68,16 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-si
 <tbody>
 <tr><td>A Vingança da Rainha (instrumental, guitarra portuguesa)</td><td>Mozart, The Magic Flute, "Der Hölle Rache", the whole voice part (IMSLP, public domain)</td><td><a href="https://acemusic.ai/song/nu2bx5c2cygy">144 s (the pick)</a> · <a href="https://acemusic.ai/song/a9b7aabpb9zt">179 s</a></td></tr>
 <tr><td>Rondo à Portuguesa (instrumental, guitarra portuguesa)</td><td>Mozart, Piano Sonata K. 331, "Rondo alla Turca", right hand (Mutopia, public domain)</td><td><a href="https://acemusic.ai/song/gcuirh6qy9pe">140 s</a> · <a href="https://acemusic.ai/song/satygiqi3r8a">113 s</a></td></tr>
+<tr><td>A Vingança da Rainha (Rock): overdriven lead guitar, power chords, bass, drums</td><td>same score as above, 140 bpm</td><td><a href="https://acemusic.ai/song/sid2jepws8rw">143 s</a> · <a href="https://acemusic.ai/song/pfb8p9ztdc42">85 s</a></td></tr>
+<tr><td>Rondo alla Turca (Rock and Roll): twangy lead guitar, boogie rhythm, slap bass, honky-tonk piano</td><td>same score as above, raised to 132 bpm</td><td><a href="https://acemusic.ai/song/2mn65ggei4i4">117 s</a> · <a href="https://acemusic.ai/song/9c239hxgevy2">122 s</a></td></tr>
 </tbody>
 </table>
-<p class="small">These four were made on ACE Music's Free plan by cl-8.suno: personal and non-commercial use only. Anything we publish as ours will be made again on a paid plan.</p>
+<p class="small">The first four were made on ACE Music's Free plan by cl-8.suno: personal and non-commercial use only. Anything we publish as ours will be made again on a paid plan. The rock versions were made on 18 Dec on the Creator plan.</p>
+
+<h2>Every file, in a public vault</h2>
+<p>For each take: MP3, lossless FLAC, the melody as MIDI and the full arrangement as MIDI (a chords track and a melody track), with sizes and sha256 in its manifest. They sit in a public SG/Send vault, encrypted at rest, opened with its published read key:</p>
+<pre><code>sgit --base-url https://dev.send.sgraph.ai clone 3eb4f3c1693cef1fcd31346e69663d30bafc645922429f62136208c26c62ee02:abr1nvbi f0045</code></pre>
+<p class="small">sgit is the SG/Send command-line tool (pip install sgit-ai). The MIDI files open in Logic or any music editor.</p>
 
 <h2>A Vingança da Rainha: the section map</h2>
 <p>Two scores of the same song. The first is what we sent; the second is what ACE Music says it played for the picked take. Pick bars by number ("bars 13 to 28") and we cut or restyle from there. Play either score in the browser, or take its MIDI into Logic.</p>
